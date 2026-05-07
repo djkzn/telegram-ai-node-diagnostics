@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400">
+  <rect width="800" height="400" fill="#1e1e2e" rx="15"/>
+  
+  <text x="400" y="40" fill="#cdd6f4" font-family="Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle">Архитектура Telegram-бота диагностики</text>
+
+  <rect x="50" y="150" width="160" height="100" fill="#89b4fa" rx="10"/>
+  <text x="130" y="200" fill="#11111b" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Telegram API</text>
+  <text x="130" y="225" fill="#11111b" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle">Прием команд</text>
+
+  <rect x="320" y="150" width="160" height="100" fill="#a6e3a1" rx="10"/>
+  <text x="400" y="200" fill="#11111b" font-family="Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" dominant-baseline="middle">diag_bot.py</text>
+  <text x="400" y="225" fill="#11111b" font-family="Arial, sans-serif" font-size="12" text-anchor="middle" dominant-baseline="middle">Обработка логики</text>
+
+  <rect x="590" y="80" width="160" height="60" fill="#f38ba8" rx="8"/>
+  <text x="670" y="115" fill="#11111b" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle">GPU (NVML / SMI)</text>
+
+  <rect x="590" y="170" width="160" height="60" fill="#f9e2af" rx="8"/>
+  <text x="670" y="205" fill="#11111b" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle">CPU (WMI / PS)</text>
+
+  <rect x="590" y="260" width="160" height="60" fill="#cba6f7" rx="8"/>
+  <text x="670" y="295" fill="#11111b" font-family="Arial, sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="middle">Disk (Shutil)</text>
+
+  <g stroke="#cdd6f4" stroke-width="3" fill="none">
+    <path d="M210 200 L305 200"/>
+    <polygon points="310,200 300,194 300,206" fill="#cdd6f4" stroke="none"/>
+    
+    <path d="M320 220 L225 220" stroke-dasharray="5,5"/>
+    <polygon points="220,220 230,214 230,226" fill="#cdd6f4" stroke="none"/>
+
+    <path d="M480 180 L535 180 L535 110 L575 110"/>
+    <polygon points="580,110 570,104 570,116" fill="#cdd6f4" stroke="none"/>
+
+    <path d="M480 200 L575 200"/>
+    <polygon points="580,200 570,194 570,206" fill="#cdd6f4" stroke="none"/>
+
+    <path d="M480 220 L535 220 L535 290 L575 290"/>
+    <polygon points="580,290 570,284 570,296" fill="#cdd6f4" stroke="none"/>
+  </g>
+</svg>
